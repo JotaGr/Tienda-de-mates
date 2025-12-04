@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con A-MaTe - Estamos aquí para ayudarte con tus consultas sobre nuestros productos de mate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Contacto - A-MaTe</title>
+</head>
+<body>
+    <header role="banner">
+        <div class="div-logo"><a href="../index.html" aria-label="Ir a inicio"><img src="../img/logo-amate.png" alt="Logo de A-MaTe" class="logo" ></a></div>
+        <nav class="header-nav" role="navigation" aria-label="Navegación principal">
+          <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./contacto.html" aria-current="page">Contacto</a></li>
+          </ul>
+        </nav>
+    </header>  
+<main>
+    <h1 class="titulo-contacto"> Contactate con nosotros!</h1>
+
+    <form action="https://formspree.io/f/mzzjjgoe" method="POST" class="form-contacto" id="form-contacto">
+        <div class="grupo-input">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" name="nombre" required aria-required="true">
+        </div>
+
+        <div class="grupo-input">
+            <label for="email">Tu email</label>
+            <input type="email" id="email" name="email" required aria-required="true" aria-describedby="email-help">
+            <small id="email-help" class="input-help">Nunca compartiremos tu email con terceros</small>
+        </div>
+
+        <div class="grupo-input">
+            <label for="message">Dejanos tu mensaje</label>
+            <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+        </div>
+
+        <div id="form-mensaje" class="form-mensaje" role="alert" aria-live="polite"></div>
+
+        <button class="btn" type="submit" id="btn-enviar">Enviar</button>
+    </form>
+
+</main>
+     <footer role="contentinfo">
+        <p>Sitio realizado por Jota-developer </p>
+        <nav class="footer-nav" aria-label="Redes sociales">
+        <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram">Instagram</a></li>
+            <li><a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp">Whatsapp</a></li>
+        </ul>
+        </nav>
+    </footer>
+
+    <script src="../js/formulario.js"></script>
+</body>
+</html>

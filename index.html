@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A-MaTe - Tu tienda online de mates, termos y accesorios. Productos de calidad para disfrutar del mejor mate.">
+    <meta name="keywords" content="mate, termos, bombillas, calabaza, acero inoxidable, yerba mate">
+    <meta name="author" content="Jota-developer">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="A-MaTe - Tienda de Mates y Accesorios">
+    <meta property="og:description" content="Tu tienda online de mates, termos y accesorios de calidad">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>A-MaTe - Tienda de Mates y Accesorios</title>
+</head>
+<body>
+    <header role="banner">
+        <div class="div-logo"><a href="./index.html" aria-label="Ir a inicio"><img src="./img/logo-amate.png" alt="Logo de A-MaTe" class="logo" ></a></div>
+        <nav class="header-nav" role="navigation" aria-label="Navegación principal">
+          <ul>
+            <li><a href="./index.html" aria-current="page">Inicio</a></li>
+            <li><a href="./pages/contacto.html">Contacto</a></li>
+            <li><a href="#" id="carrito-link" class="carrito-link" aria-label="Ver carrito de compras">
+              <span>Carrito</span> <span id="carrito-count" class="carrito-count">0</span>
+            </a></li>
+          </ul>
+        </nav>
+    </header>
+
+    <main>
+       <h1 class="titulo-home">Bienvenidos a nuestra página</h1>
+       <p class="parrafo">Bienvenidos a A-MaTe, tu tienda especializada en mates, termos y accesorios de la más alta calidad. 
+        Ofrecemos productos artesanales y de acero inoxidable para que disfrutes del mejor mate en cualquier momento del día.
+       </p>
+
+       <section>
+            <h2 class="titulo-productos">Articulos en stock</h2>
+               <div class="contenedor-tarjetas">
+                    <article class="card" data-product-id="1">
+                        <img src="./img/WhatsApp Image 2025-10-09 at 18.16.32 (1).jpeg" alt="Termo de acero inoxidable con capacidad de 1 litro" loading="lazy">
+                        <h3>Termo de acero</h3>
+                        <p class="precio">Precio: $15.000</p>
+                        <button class="btn btn-agregar" data-product="Termo de acero" data-price="15000" aria-label="Agregar Termo de acero al carrito">Agregar al carrito</button>
+                    </article>
+
+                    <article class="card" data-product-id="2">
+                        <img src="./img/WhatsApp Image 2025-10-09 at 18.16.32 (2).jpeg" alt="Mate de calabaza artesanal tradicional" loading="lazy">
+                        <h3>Mate de calabaza</h3>
+                        <p class="precio">Precio: $8.500</p>
+                        <button class="btn btn-agregar" data-product="Mate de calabaza" data-price="8500" aria-label="Agregar Mate de calabaza al carrito">Agregar al carrito</button>
+                    </article>
+
+                    <article class="card" data-product-id="3">
+                        <img src="./img/WhatsApp Image 2025-10-09 at 18.16.32.jpeg" alt="Botella térmica de acero inoxidable" loading="lazy">
+                        <h3>Botella térmica</h3>
+                        <p class="precio">Precio: $12.000</p>
+                        <button class="btn btn-agregar" data-product="Botella térmica" data-price="12000" aria-label="Agregar Botella térmica al carrito">Agregar al carrito</button>
+                    </article>
+
+                    <article class="card" data-product-id="4">
+                        <img src="./img/WhatsApp Image 2025-10-09 at 18.23.38.jpeg" alt="Set completo de mate con bombilla incluida" loading="lazy">
+                        <h3>Set Mate y Bombilla</h3>
+                        <p class="precio">Precio: $10.500</p>
+                        <button class="btn btn-agregar" data-product="Set Mate y Bombilla" data-price="10500" aria-label="Agregar Set Mate y Bombilla al carrito">Agregar al carrito</button>
+                    </article>
+               </div>   
+       </section>
+    </main>
+    <footer role="contentinfo">
+        <p>Sitio realizado por Jota-developer </p>
+        <nav class="footer-nav" aria-label="Redes sociales">
+        <ul>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram">Instagram</a></li>
+            <li><a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp">Whatsapp</a></li>
+        </ul>
+        </nav>
+    </footer>
+
+    <!-- Modal del carrito -->
+    <div id="carrito-modal" class="modal" role="dialog" aria-labelledby="carrito-titulo" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="carrito-titulo">Carrito de Compras</h2>
+                <button class="modal-close" aria-label="Cerrar carrito">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="carrito-items"></div>
+                <div class="carrito-total">
+                    <p><strong>Total: $<span id="carrito-total">0</span></strong></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-vaciar" id="vaciar-carrito">Vaciar Carrito</button>
+                <button class="btn btn-comprar" id="comprar">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/carrito.js"></script>
+</body>
+</html>
